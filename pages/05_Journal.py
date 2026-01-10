@@ -2,7 +2,8 @@
 
 import streamlit as st
 import pandas as pd
-from core.utils import format_currency, format_datetime
+from core.utils import format_datetime
+from core.utils import format_currency #noqa
 
 st.set_page_config(page_title="Trade Journal", layout="wide")
 st.title("📓 Trade Journal — The Temple of Reflection")
@@ -14,7 +15,7 @@ except FileNotFoundError:
     df = pd.DataFrame(columns=["Trade ID", "Symbol", "Direction", "Entry", "Exit", "Stop Loss", "R-Multiple", "Notes", "Timestamp"])
 
 # Display journal
-st.dataframe(df, use_container_width=True)
+st.dataframe(df, width='stretch')
 
 # Add new reflection
 st.subheader("🪞 Add Reflection")
