@@ -9,9 +9,14 @@ from utils.backtest import backtest_strategy
 from utils.alerts import generate_alert 
 from utils.ui_components import render_header, render_footer
 
-
-st.set_page_config(page_title="TradingLab", layout="wide")
+st.set_page_config(page_title="Trading Lab", layout="wide")
 render_header()
+
+st.sidebar.title("🧭 Realms of Trading Lab")
+st.sidebar.markdown("Welcome, Navigator Jagdev!")
+
+st.markdown("# 🧪 Trading Lab Cockpit")
+st.markdown("Choose a realm from the sidebar to begin your journey.")
 
 st.title("Welcome to TradingLab - Heikin-Ashi + Supertrend Trading Lab")
 st.write("This is your mythic trading dashboard.")
